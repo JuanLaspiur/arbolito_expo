@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "Roble",
+    "scientificName": "Quercus robur",
+    "bestPlantingSeason": "Primavera",
+    "careInstructions": "Requiere suelo bien drenado y riego moderado. Podar ramas secas en otoño.",
+    "wateringFrequency": "Una vez por semana",
+    "sunlight": "Sol pleno",
+    "soilType": "Bien drenado"
+  },
+  {
+    "id": "2",
+    "name": "Pino",
+    "scientificName": "Pinus sylvestris",
+    "bestPlantingSeason": "Otoño",
+    "careInstructions": "Resistente a diferentes tipos de suelo. Riego solo en periodos secos.",
+    "wateringFrequency": "Cada 10 días",
+    "sunlight": "Sol pleno",
+    "soilType": "Arenoso"
+  },
+  {
+    "id": "3",
+    "name": "Arce",
+    "scientificName": "Acer platanoides",
+    "bestPlantingSeason": "Primavera",
+    "careInstructions": "Prefiere suelos húmedos y ricos en nutrientes. Evitar encharcamientos.",
+    "wateringFrequency": "Dos veces por semana",
+    "sunlight": "Sol parcial",
+    "soilType": "Fértil y húmedo"
+  },
+  {
+    "id": "4",
+    "name": "Jacarandá",
+    "scientificName": "Jacaranda mimosifolia",
+    "bestPlantingSeason": "Primavera",
+    "careInstructions": "Necesita poda anual y riego regular. Protege del viento fuerte.",
+    "wateringFrequency": "Dos veces por semana",
+    "sunlight": "Sol pleno",
+    "soilType": "Bien drenado y fértil"
+  },
+  {
+    "id": "5",
+    "name": "Olivo",
+    "scientificName": "Olea europaea",
+    "bestPlantingSeason": "Otoño",
+    "careInstructions": "Tolera sequía, requiere poda ligera y exposición al sol.",
+    "wateringFrequency": "Una vez por semana",
+    "sunlight": "Sol pleno",
+    "soilType": "Arenoso o pedregoso"
+  }
+]

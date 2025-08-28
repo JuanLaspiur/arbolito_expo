@@ -1,22 +1,30 @@
-import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { View, StyleSheet } from 'react-native';
 import { Colors } from '../utils/colors';
 import Header from '../components/layout/Header';
 import SearchInput from '../components/ui/SearchInput';
 import { useState } from 'react';
+import TreeList from '../components/cards/trees/TreeList';
+import treesData from '../api/tree-harcode.data.json';
+import { Tree } from '../types/tree';
 
 export default function HomeScreen() {
-    const [searchImput, setSearchInput] = useState('')
+    const [searchInput, setSearchInput] = useState('');
+
+    const filteredTrees: Tree[] = treesData.filter((tree) =>
+        tree.name.toLowerCase().includes(searchInput.toLowerCase())
+    );
+
     return (
         <View style={styles.container}>
             <Header />
             <View style={styles.contentWrapper}>
                 <SearchInput
-                    placeholder='Buscar árbol...'
-                    value={searchImput}
+                    placeholder="Buscar árbol..."
+                    value={searchInput}
                     onChangeText={setSearchInput}
                 />
+                <TreeList trees={filteredTrees} />
             </View>
-
         </View>
     );
 }
@@ -26,22 +34,8 @@ const styles = StyleSheet.create({
         flex: 1,
         backgroundColor: Colors.background,
     },
-    title: {
-        color: Colors.text,
-        fontSize: 20,
-        marginBottom: 16,
-    },
-    button: {
-        backgroundColor: Colors.primary,
-        paddingVertical: 12,
-        paddingHorizontal: 20,
-        borderRadius: 8,
-    },
-    buttonText: {
-        color: '#fff',
-        fontWeight: '600',
-    }, 
     contentWrapper: {
-        padding: 16, 
+        flex: 1,
+        padding: 16,
     },
 });

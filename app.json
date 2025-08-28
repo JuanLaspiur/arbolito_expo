@@ -24,6 +24,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    }, 
+    "extra": {
+      "API_URL": "https://miapi.com",
+      "API_KEY": "123456"
     }
   }
 }
